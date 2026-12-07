@@ -588,7 +588,7 @@ An in-class showcase session for the prototype will take place on **December 2**
 - Summarize and present the entire design process in a 3-minute video (hard limit)
 - Due Date: Wednesday 12/9 before class
 
-### Final Project Video (8%)
+### Final Project Video
 
 For the final milestone, your team will make a 3-minute (180s) video of your project, summarizing the entire design process. We will devote the classes on 12/9 to this. For each team, we will play your video, then have a brief Q&A.
 
@@ -608,10 +608,10 @@ Canvas as a team (ie, one per project team).
 
 Grading rubric of final presentation:
 
-- 3 points: submitted a clear and understandable video
-- 1 point: presented user needs in the video
-- 1 point: prsented explored solutions and iterations in the video
-- 3 points: presented your final prototype's capabilities and interactions in the video
+- 2 points: a clear and understandable video
+- 1 point: user needs and your solution in the video
+- 7 points: your final prototype's capabilities and interactions in the video
+- 2 points: key feedback you received and how you have addressed them
 
 ## (Optional) Project Team Peer Evaluation
 
